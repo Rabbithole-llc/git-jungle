@@ -1,11 +1,25 @@
-# 🚧 Coming Soon
+# 🪢 Level 07 — Vines & Ropes
 
-This level is still being built.
+> *"I broke it. Now what?" — every developer, every week.*
 
-**Playable today:**
-- ✅ [Level 00 — The Three Tools](./00-the-three-tools.md)
-- ✅ [Level 01 — Base Camp](./01-base-camp/README.md)
+**Status:** 🛠️ Active development.
 
-**Want to know when this drops?** Star the repo on GitHub.
+---
+
+## What you'll learn here (preview)
+
+- `git stash` — tucking away work-in-progress without committing
+- `git reflog` — Git's secret undo history (you almost never lose work)
+- `git revert` vs `git reset` — when each is safe (and when each is dangerous)
+- The "I'm lost, what do I do" decision tree
+- Three pre-staged disasters you'll recover from
+
+The recovery toolkit you didn't know you needed until you needed it.
+
+---
+
+## 🌐 Full immersive version
+
+Coming at **git-jungle.vercel.app**.
 
 🌿

@@ -1,11 +1,25 @@
-# 🚧 Coming Soon
+# 🕳️ Level 06 — Quicksand
 
-This level is still being built.
+> *Every adventurer falls into one. The good ones know how to climb out.*
 
-**Playable today:**
-- ✅ [Level 00 — The Three Tools](./00-the-three-tools.md)
-- ✅ [Level 01 — Base Camp](./01-base-camp/README.md)
+**Status:** 🛠️ Active development.
 
-**Want to know when this drops?** Star the repo on GitHub.
+---
+
+## What you'll learn here (preview)
+
+- What a **merge conflict** actually is, and why it happens
+- How to read conflict markers (`<<<<<<<`, `=======`, `>>>>>>>`) without panicking
+- How to resolve conflicts in the terminal vs in VS Code
+- A pre-staged conflict scenario you'll resolve hands-on
+- The mindset shift: conflicts aren't errors, they're a question Git asks you
+
+The boss every Git learner faces. After this level, conflicts go from terrifying to routine.
+
+---
+
+## 🌐 Full immersive version
+
+Coming at **git-jungle.vercel.app**.
 
 🌿

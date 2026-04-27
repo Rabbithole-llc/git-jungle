@@ -1,11 +1,25 @@
-# 🚧 Coming Soon
+# 🐆 Level 08 — The Tribe
 
-This level is still being built.
+> *Code review is a love language. Learn to speak it.*
 
-**Playable today:**
-- ✅ [Level 00 — The Three Tools](./00-the-three-tools.md)
-- ✅ [Level 01 — Base Camp](./01-base-camp/README.md)
+**Status:** 🛠️ Active development.
 
-**Want to know when this drops?** Star the repo on GitHub.
+---
+
+## What you'll learn here (preview)
+
+- How to write a PR description that respects reviewers' time
+- How to give review feedback (comment on code, not people)
+- How to receive feedback without ego
+- Working with AI agents that open PRs on your behalf
+- The unspoken rules of code review etiquette
+
+The soft skills that separate good engineers from great ones.
+
+---
+
+## 🌐 Full immersive version
+
+Coming at **git-jungle.vercel.app**.
 
 🌿
